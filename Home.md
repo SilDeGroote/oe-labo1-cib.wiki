@@ -17,3 +17,4 @@ Link example to [[White Cat Rocks]] Wiki
 Link example to [[Killer Flamingo]] Wiki
 
 [[klikbare tekst|Home#welcome-to-the-best-repository-ever-wiki!]] 
+[[klikbare tekst|Home]] 
