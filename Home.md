@@ -8,9 +8,9 @@ en dit
 en dit
 en dit
 
-<https://evilgeniusgame.com/en>
+Link example using < > notation <https://evilgeniusgame.com/en>
 
-[Evil Genuis](https://evilgeniusgame.com/en)
+Link example using [] () notation [Evil Genuis](https://evilgeniusgame.com/en)
 
 Link example to [[White Cat Rocks]] Wiki 
 *** 
