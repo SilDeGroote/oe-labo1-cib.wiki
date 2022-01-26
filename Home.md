@@ -3,4 +3,5 @@ Welcome to the oe-labo1-cib wiki!
 ##wat dit geeft
 en dit
 µ
-Link example using < > notation <https://evilgeniusgame.com/en>
+<https://evilgeniusgame.com/en>
+[Evil Genuis](https://evilgeniusgame.com/en)
