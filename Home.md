@@ -1,12 +1,12 @@
 Welcome to the oe-labo1-cib wiki!
 
-#we gaan eens kijken
+-we gaan eens kijken
 
-##wat dit geeft
+-wat dit geeft
 en dit
 
 en dit
-en dit
+-en dit
 
 Link example using < > notation <https://evilgeniusgame.com/en>
 
